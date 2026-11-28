@@ -116,6 +116,23 @@ kbd{color:#61477c}
 .training .quick{background:#fcf5ff}
 .training .quick b{color:#6b478f}
 .source{color:#644080}
+.video-panel{
+  max-width:900px;
+  margin-inline:auto;
+  padding:clamp(12px,3vw,26px);
+  background:linear-gradient(135deg,#f2ebff,#fff4fa);
+}
+.video-panel h2{margin:0 0 14px}
+.video-player{
+  display:block;
+  width:100%;
+  min-height:200px;
+  aspect-ratio:16 / 9;
+  background:#302641;
+  border:0;
+  border-radius:16px;
+}
+.video-actions{display:flex;justify-content:flex-end;margin-top:14px}
 details{border-color:#e5d8ed}
 input[type=checkbox],progress{accent-color:#7955a2}
 footer{background:#f5edfc}
@@ -156,7 +173,7 @@ footer{background:#f5edfc}
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#"><img class="mark" src="output/imagegen/fluffy-drone-icon.webp" width="32" height="32" alt="">ふわりフライト</a>
-<nav aria-label="ページ内ナビゲーション"><a href="#rules">飛行ルール</a><a href="#practice">基本操作</a><a href="#check">飛行前チェック</a></nav>
+<nav aria-label="ページ内ナビゲーション"><a href="#video">動画</a><a href="#rules">飛行ルール</a><a href="#practice">基本操作</a><a href="#check">飛行前チェック</a></nav>
 </div></header>
 <main class="wrap">
 <div class="hero">
@@ -178,6 +195,13 @@ footer{background:#f5edfc}
 </div></div>
 <aside class="quick" aria-labelledby="quick-title"><h2 id="quick-title">飛行ルールの基準</h2><div><b>100 g</b><span>屋外飛行で登録が必要になる重さ</span></div><div><b>150 m</b><span>地表・水面からの空域基準</span></div><div><b>30 m</b><span>第三者やその物件との距離</span></div></aside>
 </div>
+<section id="video" aria-labelledby="video-title">
+<div class="panel video-panel">
+<h2 id="video-title">動画を見る</h2>
+<iframe class="video-player" src="https://www.youtube-nocookie.com/embed/1OEFvir7vVM" title="YouTube 動画プレーヤー" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+<div class="video-actions"><a class="button" href="https://youtu.be/1OEFvir7vVM">YouTubeで見る ↗</a></div>
+</div>
+</section>
 <section id="rules" aria-labelledby="rules-title">
 <p class="eyebrow">お空のおやくそく</p><h2 id="rules-title">飛ばす前に知っておくルール</h2>
 <p class="sub">日本国内での屋外飛行を想定しています。飛行場所・機体・飛ばし方に応じて、必要な手続きが変わります。</p>
